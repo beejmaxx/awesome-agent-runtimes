@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-03T09:56:04+00:00",
+  "generated_at": "2026-10-04T10:38:18+00:00",
   "categories": [
     {
       "id": "work-state",
@@ -77,8 +77,8 @@
       "repository_url": "https://github.com/ag-ui-protocol/ag-ui",
       "evidence_url": "https://github.com/ag-ui-protocol/ag-ui#readme",
       "github": {
-        "stars": 16275,
-        "forks": 1482,
+        "stars": 16297,
+        "forks": 1488,
         "language": "TypeScript",
         "license": "MIT",
         "archived": false,
@@ -100,13 +100,13 @@
       "repository_url": "https://github.com/agentclientprotocol/agent-client-protocol",
       "evidence_url": "https://github.com/agentclientprotocol/agent-client-protocol#readme",
       "github": {
-        "stars": 4362,
-        "forks": 415,
+        "stars": 4367,
+        "forks": 416,
         "language": "Rust",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2025-06-23T17:39:36Z",
-        "pushed_at": "2026-10-03T06:38:35Z"
+        "pushed_at": "2026-10-04T05:56:38Z"
       }
     },
     {
@@ -122,8 +122,8 @@
       "repository_url": "https://github.com/agentskills/agentskills",
       "evidence_url": "https://github.com/agentskills/agentskills#readme",
       "github": {
-        "stars": 25871,
-        "forks": 1948,
+        "stars": 25897,
+        "forks": 1952,
         "language": "Python",
         "license": "Apache-2.0",
         "archived": false,
@@ -144,8 +144,8 @@
       "repository_url": "https://github.com/a2aproject/A2A",
       "evidence_url": "https://github.com/a2aproject/A2A#readme",
       "github": {
-        "stars": 25996,
-        "forks": 2641,
+        "stars": 26003,
+        "forks": 2645,
         "language": "Shell",
         "license": "Apache-2.0",
         "archived": false,
@@ -166,8 +166,8 @@
       "repository_url": "https://github.com/agentsmd/agents.md",
       "evidence_url": "https://github.com/agentsmd/agents.md#readme",
       "github": {
-        "stars": 24742,
-        "forks": 1892,
+        "stars": 24758,
+        "forks": 1894,
         "language": "TypeScript",
         "license": "MIT",
         "archived": false,
@@ -188,13 +188,13 @@
       "repository_url": "https://github.com/gastownhall/beads",
       "evidence_url": "https://github.com/gastownhall/beads#readme",
       "github": {
-        "stars": 27601,
+        "stars": 27622,
         "forks": 1876,
         "language": "Go",
         "license": "MIT",
         "archived": false,
         "created_at": "2025-10-12T03:09:46Z",
-        "pushed_at": "2026-10-03T07:27:43Z"
+        "pushed_at": "2026-10-04T10:30:44Z"
       }
     },
     {
@@ -211,7 +211,7 @@
       "repository_url": "https://github.com/cedar-policy/cedar",
       "evidence_url": "https://github.com/cedar-policy/cedar#readme",
       "github": {
-        "stars": 1761,
+        "stars": 1762,
         "forks": 177,
         "language": "Rust",
         "license": "Apache-2.0",
@@ -233,13 +233,13 @@
       "repository_url": "https://github.com/thedotmack/claude-mem",
       "evidence_url": "https://github.com/thedotmack/claude-mem#readme",
       "github": {
-        "stars": 95214,
-        "forks": 8431,
+        "stars": 95810,
+        "forks": 8469,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2025-08-31T20:50:03Z",
-        "pushed_at": "2026-10-03T06:33:20Z"
+        "pushed_at": "2026-10-04T09:15:15Z"
       }
     },
     {
@@ -255,13 +255,13 @@
       "repository_url": "https://github.com/topoteretes/cognee",
       "evidence_url": "https://github.com/topoteretes/cognee#readme",
       "github": {
-        "stars": 31320,
-        "forks": 3157,
+        "stars": 31344,
+        "forks": 3170,
         "language": "Python",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2023-08-16T16:16:33Z",
-        "pushed_at": "2026-10-02T20:55:58Z"
+        "pushed_at": "2026-10-04T03:46:23Z"
       }
     },
     {
@@ -277,13 +277,13 @@
       "repository_url": "https://github.com/ComposioHQ/composio",
       "evidence_url": "https://github.com/ComposioHQ/composio#readme",
       "github": {
-        "stars": 30412,
-        "forks": 4843,
+        "stars": 30431,
+        "forks": 4847,
         "language": "TypeScript",
         "license": "MIT",
         "archived": false,
         "created_at": "2024-02-23T13:58:27Z",
-        "pushed_at": "2026-10-03T06:48:34Z"
+        "pushed_at": "2026-10-04T08:22:39Z"
       }
     },
     {
@@ -299,13 +299,13 @@
       "repository_url": "https://github.com/CopilotKit/CopilotKit",
       "evidence_url": "https://github.com/CopilotKit/CopilotKit#readme",
       "github": {
-        "stars": 37693,
-        "forks": 4684,
+        "stars": 37732,
+        "forks": 4691,
         "language": "TypeScript",
         "license": "MIT",
         "archived": false,
         "created_at": "2023-06-19T04:08:31Z",
-        "pushed_at": "2026-10-03T01:10:36Z"
+        "pushed_at": "2026-10-04T03:13:59Z"
       }
     },
     {
@@ -321,8 +321,8 @@
       "repository_url": "https://github.com/confident-ai/deepeval",
       "evidence_url": "https://github.com/confident-ai/deepeval#readme",
       "github": {
-        "stars": 18592,
-        "forks": 2014,
+        "stars": 18617,
+        "forks": 2017,
         "language": "Python",
         "license": "Apache-2.0",
         "archived": false,
@@ -343,7 +343,7 @@
       "repository_url": "https://github.com/firecracker-microvm/firecracker",
       "evidence_url": "https://github.com/firecracker-microvm/firecracker#readme",
       "github": {
-        "stars": 37126,
+        "stars": 37137,
         "forks": 2655,
         "language": "Rust",
         "license": "Apache-2.0",
@@ -365,13 +365,13 @@
       "repository_url": "https://github.com/getzep/graphiti",
       "evidence_url": "https://github.com/getzep/graphiti#readme",
       "github": {
-        "stars": 31399,
-        "forks": 3221,
+        "stars": 31422,
+        "forks": 3224,
         "language": "Python",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2024-08-08T22:08:30Z",
-        "pushed_at": "2026-10-02T16:30:54Z"
+        "pushed_at": "2026-10-04T09:46:00Z"
       }
     },
     {
@@ -387,13 +387,13 @@
       "repository_url": "https://github.com/google/gvisor",
       "evidence_url": "https://github.com/google/gvisor#readme",
       "github": {
-        "stars": 19483,
-        "forks": 2015,
+        "stars": 19500,
+        "forks": 2018,
         "language": "Go",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2018-04-26T21:28:49Z",
-        "pushed_at": "2026-10-03T09:34:34Z"
+        "pushed_at": "2026-10-04T09:50:48Z"
       }
     },
     {
@@ -409,13 +409,13 @@
       "repository_url": "https://github.com/kubernetes/kubernetes",
       "evidence_url": "https://github.com/kubernetes/kubernetes#readme",
       "github": {
-        "stars": 128172,
-        "forks": 45854,
+        "stars": 128250,
+        "forks": 45998,
         "language": "Go",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2014-06-06T22:56:04Z",
-        "pushed_at": "2026-10-03T05:53:17Z"
+        "pushed_at": "2026-10-04T07:22:21Z"
       }
     },
     {
@@ -432,13 +432,13 @@
       "repository_url": "https://github.com/langfuse/langfuse",
       "evidence_url": "https://github.com/langfuse/langfuse#readme",
       "github": {
-        "stars": 35328,
-        "forks": 3911,
+        "stars": 35357,
+        "forks": 3918,
         "language": "TypeScript",
         "license": "MIT (core)",
         "archived": false,
         "created_at": "2023-05-18T17:47:09Z",
-        "pushed_at": "2026-10-02T21:21:34Z"
+        "pushed_at": "2026-10-03T13:05:48Z"
       }
     },
     {
@@ -455,13 +455,13 @@
       "repository_url": "https://github.com/BerriAI/litellm",
       "evidence_url": "https://github.com/BerriAI/litellm#readme",
       "github": {
-        "stars": 60075,
-        "forks": 11990,
+        "stars": 60117,
+        "forks": 12005,
         "language": "Python",
         "license": "MIT (core)",
         "archived": false,
         "created_at": "2023-07-27T00:09:52Z",
-        "pushed_at": "2026-10-03T09:54:40Z"
+        "pushed_at": "2026-10-04T10:35:12Z"
       }
     },
     {
@@ -477,8 +477,8 @@
       "repository_url": "https://github.com/mem0ai/mem0",
       "evidence_url": "https://github.com/mem0ai/mem0#readme",
       "github": {
-        "stars": 66512,
-        "forks": 7838,
+        "stars": 66553,
+        "forks": 7843,
         "language": "Python",
         "license": "Apache-2.0",
         "archived": false,
@@ -500,13 +500,13 @@
       "repository_url": "https://github.com/modal-labs/modal-client",
       "evidence_url": "https://github.com/modal-labs/modal-client#readme",
       "github": {
-        "stars": 521,
+        "stars": 522,
         "forks": 136,
         "language": "Python",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2022-10-18T23:14:11Z",
-        "pushed_at": "2026-10-03T00:01:49Z"
+        "pushed_at": "2026-10-03T16:03:14Z"
       }
     },
     {
@@ -523,8 +523,8 @@
       "repository_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
       "evidence_url": "https://github.com/modelcontextprotocol/modelcontextprotocol#readme",
       "github": {
-        "stars": 9368,
-        "forks": 1850,
+        "stars": 9376,
+        "forks": 1852,
         "language": "TypeScript",
         "license": "Apache-2.0 / MIT transition",
         "archived": false,
@@ -545,8 +545,8 @@
       "repository_url": "https://github.com/open-policy-agent/opa",
       "evidence_url": "https://github.com/open-policy-agent/opa#readme",
       "github": {
-        "stars": 12307,
-        "forks": 1690,
+        "stars": 12308,
+        "forks": 1689,
         "language": "Go",
         "license": "Apache-2.0",
         "archived": false,
@@ -569,12 +569,12 @@
       "evidence_url": "https://github.com/open-telemetry/semantic-conventions#readme",
       "github": {
         "stars": 660,
-        "forks": 399,
+        "forks": 400,
         "language": "Jinja",
         "license": "Apache-2.0",
         "archived": false,
         "created_at": "2023-05-09T17:15:53Z",
-        "pushed_at": "2026-10-02T14:58:49Z"
+        "pushed_at": "2026-10-04T04:21:57Z"
       }
     },
     {
@@ -591,13 +591,13 @@
       "repository_url": "https://github.com/Arize-ai/phoenix",
       "evidence_url": "https://github.com/Arize-ai/phoenix#readme",
       "github": {
-        "stars": 11689,
-        "forks": 1178,
+        "stars": 11703,
+        "forks": 1180,
         "language": "Python",
         "license": "Elastic-2.0",
         "archived": false,
         "created_at": "2022-11-09T23:44:35Z",
-        "pushed_at": "2026-10-03T03:05:44Z"
+        "pushed_at": "2026-10-04T08:31:43Z"
       }
     },
     {
@@ -613,8 +613,8 @@
       "repository_url": "https://github.com/OthmanAdi/planning-with-files",
       "evidence_url": "https://github.com/OthmanAdi/planning-with-files#readme",
       "github": {
-        "stars": 27263,
-        "forks": 2268,
+        "stars": 27278,
+        "forks": 2269,
         "language": "Shell",
         "license": "MIT",
         "archived": false,
@@ -635,13 +635,13 @@
       "repository_url": "https://github.com/promptfoo/promptfoo",
       "evidence_url": "https://github.com/promptfoo/promptfoo#readme",
       "github": {
-        "stars": 25663,
-        "forks": 2426,
+        "stars": 25694,
+        "forks": 2432,
         "language": "TypeScript",
         "license": "MIT",
         "archived": false,
         "created_at": "2023-04-28T15:48:49Z",
-        "pushed_at": "2026-10-03T09:44:10Z"
+        "pushed_at": "2026-10-04T10:36:45Z"
       }
     },
     {
@@ -659,7 +659,7 @@
       "repository_url": "https://github.com/restatedev/restate",
       "evidence_url": "https://github.com/restatedev/restate#readme",
       "github": {
-        "stars": 4510,
+        "stars": 4516,
         "forks": 212,
         "language": "Rust",
         "license": "BSL-1.1",
@@ -681,7 +681,7 @@
       "repository_url": "https://github.com/superagent-ai/superagent",
       "evidence_url": "https://github.com/superagent-ai/superagent#readme",
       "github": {
-        "stars": 6762,
+        "stars": 6765,
         "forks": 964,
         "language": "TypeScript",
         "license": "MIT",
